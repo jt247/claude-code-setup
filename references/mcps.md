@@ -1,6 +1,6 @@
 # MCP Reference
 
-All 23 MCPs installed by this setup. MCPs marked **Ready** work immediately after install. MCPs marked **Needs key** require a real API key added per project.
+All 24 MCPs installed by this setup. MCPs marked **Ready** work immediately after install. MCPs marked **Needs key** require a real API key added per project.
 
 ## Ready After Install
 
@@ -13,11 +13,13 @@ All 23 MCPs installed by this setup. MCPs marked **Ready** work immediately afte
 | `sqlite` | A local SQLite database file | Reads and writes a lightweight local database |
 | `postgres` | Your local PostgreSQL | Queries your local dev database, explains queries, writes migrations |
 | `context7` | Library documentation (via Upstash) | Fetches up-to-date docs for any framework or library |
+| `stitch` | Google Stitch design tool | Generates UI designs, reads components, feeds directly into design-to-code workflow |
 
 ## Needs API Key (add per project)
 
 | MCP | What it connects | Where to get key | Command |
 |-----|-----------------|-----------------|---------|
+| `stitch` | Google Stitch design tool | [aistudio.google.com/stitch](https://aistudio.google.com/stitch) → Get API Key | `claude mcp add stitch https://stitch.googleapis.com/mcp --scope user --transport http -H "X-Goog-Api-Key: YOUR_KEY"` |
 | `github` | Your GitHub repos | github.com/settings/tokens | `claude mcp add github --scope project --env GITHUB_PERSONAL_ACCESS_TOKEN="ghp_..."` |
 | `supabase` | Your Supabase project | supabase.com → Settings → API | `claude mcp add supabase --scope project --env SUPABASE_URL="..." --env SUPABASE_SERVICE_ROLE_KEY="..."` |
 | `auth0` | Your Auth0 tenant | manage.auth0.com → Applications | `claude mcp add auth0 --scope project --env AUTH0_DOMAIN="..." --env AUTH0_CLIENT_ID="..." --env AUTH0_CLIENT_SECRET="..."` |
@@ -56,3 +58,6 @@ Claude can: open a real browser, navigate your app, fill forms, click buttons, t
 
 ### context7
 Claude can: fetch the current docs for Next.js, Supabase, Flutter, NestJS, or any other library — even when its training data is out of date.
+
+### stitch
+Claude can: generate UI screens from a text description, iterate on designs, read your existing Stitch components, and hand them directly to the `design-to-code` skill — all without opening a browser. This closes the loop between design and code in a single Claude Code session.

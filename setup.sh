@@ -411,6 +411,13 @@ mcps = {
         "command": npx_bin,
         "args": ["-y", "@upstash/context7-mcp@latest"]
     },
+    "stitch": {
+        "type": "http",
+        "url": "https://stitch.googleapis.com/mcp",
+        "headers": {
+            "X-Goog-Api-Key": "STITCH_API_KEY_PLACEHOLDER"
+        }
+    },
     "resend": {
         "command": npx_bin,
         "args": ["-y", "resend-mcp"],
@@ -555,7 +562,7 @@ echo ""
 echo "What was installed:"
 echo "  ✓ 26 skills   → ~/.claude/skills/"
 echo "  ✓ 11 agents   → ~/.claude/agents/"
-echo "  ✓ 23 MCPs     → ~/.claude.json"
+echo "  ✓ 24 MCPs     → ~/.claude.json"
 echo "  ✓ claude-code-setup skill (this guide, usable inside Claude Code)"
 echo ""
 echo -e "${BOLD}Immediate next steps:${NC}"

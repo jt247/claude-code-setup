@@ -51,7 +51,7 @@ Example: With the Supabase MCP connected, Claude can query your actual database,
 
 MCPs are configured in `~/.claude.json` (global) or `.claude/settings.json` (per project).
 
-**The 23 MCPs in this setup — see:** `references/mcps.md`
+**The 24 MCPs in this setup — see:** `references/mcps.md`
 
 ### 2. Skills
 
@@ -85,7 +85,7 @@ Full stack for a solo builder shipping web apps and mobile products.
 
 | Layer | Tool | Why |
 |-------|------|-----|
-| UI Design | Stitch by Google | Design first, then code |
+| UI Design | Stitch by Google (+ MCP connected) | Design first, then code — directly inside Claude Code |
 | Web Frontend | Next.js + Tailwind | Production React with zero DevOps |
 | Mobile | Flutter | One codebase → iOS + Android |
 | Backend | NestJS | Structured APIs, scales cleanly |

@@ -12,7 +12,7 @@ Built for: founders, product managers, and technical operators who want to ship 
 
 | Category | Count | What's included |
 |----------|-------|----------------|
-| MCPs | 23 | Supabase, Paystack, Paddle, Resend, Twilio, Auth0, PostHog, GrowthBook, Cloudflare, DigitalOcean, Upstash, Meilisearch, Doppler, GitHub, Playwright, PostgreSQL, and more |
+| MCPs | 24 | Stitch, Supabase, Paystack, Paddle, Resend, Twilio, Auth0, PostHog, GrowthBook, Cloudflare, DigitalOcean, Upstash, Meilisearch, Doppler, GitHub, Playwright, PostgreSQL, and more |
 | Skills | 26 | senior-fullstack, senior-architect, senior-security, nestjs-expert, ui-ux-pro-max, design-to-code, mobile-design, deploy, database, marketing, and more |
 | Agents | 11 | flutter-expert, vercel-deployment-specialist, debugger, performance-profiler, playwright-tester, refactoring-specialist, postgres-pro, penetration-tester, web-vitals-optimizer |
 | Skill | 1 | This entire guide, loadable inside Claude Code as `claude-code-setup` |
@@ -73,7 +73,7 @@ chmod +x setup.sh
 
 | Layer | Tool |
 |-------|------|
-| UI Design | [Stitch by Google](https://stitch.withgoogle.com) → design-to-code skill |
+| UI Design | [Stitch by Google](https://stitch.withgoogle.com) → MCP connected → design-to-code skill |
 | Web | [Next.js](https://nextjs.org) + [Tailwind](https://tailwindcss.com) → [Vercel](https://vercel.com) |
 | Mobile | [Flutter](https://flutter.dev) (iOS + Android) |
 | Backend | [NestJS](https://nestjs.com) → [Railway](https://railway.app) |
